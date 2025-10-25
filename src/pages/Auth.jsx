@@ -220,7 +220,7 @@ const Auth = () => {
                     <input
                       id="email"
                       type="email"
-                      placeholder="name@company.com"
+                      placeholder="Email address"
                       name="email"
                       value={formData.email}
                       onChange={handleInputChange}
